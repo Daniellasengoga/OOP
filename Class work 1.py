@@ -8,11 +8,16 @@ course5 = int(input("enter the grade points of the student:"))
 
 total= course1+course2+course3+course4+course5
 
+total = (total/500)*100
 
-Get an employee name
-Wages:20
-Hours:8
-Days:20
-
-The Total Salary= wages * hours * days
-print("The total salary is ")
+print("total", total)
+if total <100 and total> 90:
+    print ("Grade A")
+if total <80 and total> 89:
+    print("Grade B")
+if total <70 or total <= 79:
+    print("Grade C")
+if total < 60 or total <= 69:
+    print("Grade D")
+if total < 0 or total <= 59:
+    print("Grade F")
